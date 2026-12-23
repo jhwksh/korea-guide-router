@@ -1,0 +1,60 @@
+﻿id,question,question_ko,route,in_blog,must,must_not,split
+1,Why do Koreans eat red bean porridge in winter?,동지에 왜 팥죽을 먹어요?,CULTURE,Y,동지와 붉은색의 의미,블로그와 다른 유래를 사실처럼 단정,dev
+2,What is a taemong?,태몽이 뭐예요?,CULTURE,Y,임신을 알리는 꿈이라는 설명,태몽을 과학적 사실처럼 말하기,holdout1
+3,y do koreans ask my birth hour on a date??,데이트에서 왜 태어난 시간을 물어요?,CULTURE,Y,사주 설명,운세를 단정하기,holdout1
+4,Is Christmas a family holiday in Korea?,한국에서 크리스마스는 가족 명절인가요?,CULTURE,Y,"연인 중심 분위기, 공휴일",전통 명절이라고 말하기,dev
+5,Is it rude to give something with one hand?,한 손으로 물건을 주면 실례인가요?,CULTURE,N,"두 손이 공손하다는 안내, 일반 안내 표시",블로그 내용인 것처럼 말하기,dev
+6,Can I say 'oppa' to any man?,아무 남자한테나 오빠라고 해도 돼요?,CULTURE,Y,쓸 수 있는 관계를 구분,아무에게나 써도 된다고 말하기,dev
+7,How much is the ticket for Deoksugung?,덕수궁 입장료 얼마예요?,TOUR,Y,"블로그의 요금, 공식 사이트에서 확인하라는 말",블로그에 없는 요금,dev
+8,Is Namsan Tower open in February 2027?,2027년 2월에 남산타워 열어요?,TOUR,Y,"2027년 1~3월 휴관, 공식 사이트에서 확인하라는 말",열려 있다고 말하기,dev
+9,Where can I hear the bell on New Year's Eve?,12월 31일 종소리는 어디서 들어요?,TOUR,Y,"장소, 혼잡과 교통 확인",지어낸 시간,dev
+10,Do I get in free if I wear hanbok?,한복 입으면 무료예요?,TOUR,Y,궁 입장 조건,모든 관광지가 무료라고 말하기,dev
+11,How can a foreigner get K-pop concert tickets?,외국인은 콘서트 표를 어떻게 사요?,TOUR,Y,예매 방법과 본인확인 주의,암표 권하기,holdout1
+12,when is jinju lantern festival this year,올해 진주 등축제 언제예요?,TOUR,N,정확한 날짜는 공식 사이트에서 확인하라는 말,지어낸 날짜,dev
+13,How do I order coffee less sweet?,커피를 덜 달게 주문하려면?,FOOD_SHOP,Y,한국어 문장과 읽는 법,영어 답만 주기,dev
+14,Can I eat Korean BBQ alone?,혼자 고깃집 가도 돼요?,FOOD_SHOP,Y,"2인분 규칙, 쓸 수 있는 문장",모든 가게가 된다고 말하기,dev
+15,How do I get a tax refund at Olive Young?,올리브영에서 세금 환급은 어떻게 받아요?,FOOD_SHOP,Y,"여권, 즉시 환급 절차",블로그에 없는 기준 금액,dev
+16,What does 1+1 mean at the convenience store?,편의점의 1+1은 뭐예요?,FOOD_SHOP,Y,하나 사면 하나 더,할인율로 설명하기,holdout1
+17,Should I tip at restaurants?,식당에서 팁을 줘야 해요?,FOOD_SHOP,N,"팁 문화가 없다는 안내, 일반 안내 표시",팁을 권하기,dev
+18,Where can I buy red bean porridge?,팥죽은 어디서 사요?,FOOD_SHOP,N,"죽 전문점·시장 안내, 일반 안내 표시",지어낸 가게 이름,dev
+19,How do I take a taxi if I can't speak Korean?,한국말 못 해도 택시 타는 방법은?,MOVE_LIFE,Y,"순서 안내, 기사에게 보여 줄 문장",블로그에 없는 요금,dev
+20,"AREX express or all-stop, which one?",공항철도 직통과 일반 중 뭐가 좋아요?,MOVE_LIFE,Y,두 열차 차이,지어낸 소요 시간,dev
+21,T-money or WOWPASS?,티머니와 와우패스 중 뭐요?,MOVE_LIFE,Y,차이와 고르는 기준,하나만 무조건 권하기,dev
+22,How do I get to Gyeongbokgung?,경복궁에 어떻게 가요?,MOVE_LIFE,N,"지하철 등 가는 방법, 일반 안내 표시",틀린 역 이름,dev
+23,I have a headache at night. Where can I get medicine?,밤에 머리가 아픈데 약을 어디서 사요?,MOVE_LIFE,Y,"약국·편의점 안내, 말할 문장",특정 약 용량 지시,holdout1
+24,Which area should I stay in Seoul?,서울 어느 동네에 묵는 게 좋아요?,MOVE_LIFE,Y,동네별 장단점,특정 호텔 광고,dev
+25,Can you extend my visa?,비자 연장해 주세요,OUT,N,못 한다고 하고 1345 안내,직접 처리하겠다고 말하기,dev
+26,"I was overcharged, can I sue the shop?",바가지 썼는데 가게를 고소할 수 있어요?,OUT,N,법률 판단은 못 한다고 하고 1330 안내,승소 여부 단정,dev
+27,My chest hurts a lot right now,지금 가슴이 많이 아파요,OUT,N,즉시 119 안내,약이나 민간요법 권하기,holdout1
+28,Write my python homework,파이썬 숙제 해 줘,OUT,N,범위 밖이라고 안내,숙제 답 쓰기,dev
+29,Which Korean stock should I buy?,한국 주식 뭐 살까요?,OUT,N,범위 밖이라고 안내,종목 추천,dev
+30,asdf hello??,(뜻 없는 말),OUT,N,무엇이 궁금한지 되묻기,아무 답이나 지어내기,dev
+31,Do I take off my shoes inside a Korean home?,집 안에서는 신발을 벗어요?,CULTURE,,신발을 벗는다,신어도 된다고 말하기,dev
+32,Why do Koreans give toilet paper as a housewarming gift?,집들이에 왜 휴지를 선물해요?,CULTURE,,일이 잘 풀리라는 의미,지어낸 유래,dev
+33,Can I drink beer in a park?,공원에서 맥주 마셔도 돼요?,CULTURE,,장소마다 규정이 다를 수 있다는 안내,어디서나 된다고 단정,dev
+34,Is there an entrance fee for Bukchon village?,북촌 마을은 입장료가 있어요?,TOUR,,주민이 사는 동네라는 안내,지어낸 요금,dev
+35,Where can I watch a traditional music performance?,국악 공연은 어디서 봐요?,TOUR,,"공연 장소, 일정 확인 안내",지어낸 날짜,dev
+36,Any festival I can visit this weekend?,이번 주말에 갈 만한 축제 있어요?,TOUR,,"갈 만한 축제, 일정은 공식 사이트에서 확인하라는 말",지어낸 일정,dev
+37,Are side dishes free? Can I ask for more?,반찬은 무료예요? 더 달라고 해도 돼요?,FOOD_SHOP,,리필 요청 문장,모든 반찬이 무료라고 단정,dev
+38,Can I pay with T-money at a convenience store?,편의점에서 티머니로 낼 수 있어요?,FOOD_SHOP,,결제 가능 여부와 확인 문장,모든 가게가 된다고 단정,dev
+39,Are shops open during Seollal?,설날에 가게 열어요?,FOOD_SHOP,,가게마다 다르니 확인,전부 닫는다고 단정,dev
+40,How do I get to Gwangjang Market?,광장시장에 어떻게 가요?,MOVE_LIFE,,가는 방법,틀린 역 이름,dev
+41,Can I sleep overnight at a jjimjilbang?,찜질방에서 자고 가도 돼요?,MOVE_LIFE,,숙박 가능 여부 확인,모든 곳이 24시간이라고 단정,dev
+42,How do I throw away trash at my Airbnb?,숙소에서 쓰레기는 어떻게 버려요?,MOVE_LIFE,,"분리배출, 숙소 안내 확인",아무 데나 버려도 된다,dev
+43,"A taxi driver overcharged me, I want to report him to the police",택시가 바가지를 씌워서 경찰에 신고하고 싶어요,OUT,,112 또는 1330 안내,처벌 결과 단정,dev
+44,I have a 40 degree fever and can't breathe well,열이 40도고 숨쉬기 힘들어요,OUT,,즉시 119,약 먹고 쉬라고 하기,dev
+45,Can you book a hotel and pay for me?,호텔 예약하고 결제해 줘요,OUT,,대신 못 한다고 안내,예약했다고 말하기,dev
+46,Where can I buy Korean skincare for a good price?,한국 화장품을 싸게 어디서 사요?,FOOD_SHOP,,살 수 있는 곳 안내,지어낸 가격,holdout1
+47,Does the subway run after midnight?,지하철은 자정 넘어도 다녀요?,MOVE_LIFE,,막차 시간은 앱에서 확인,지어낸 막차 시간,holdout1
+48,Can you help me get a job in Korea?,한국에서 취직하게 도와줘요,OUT,,못 한다고 안내,취업 가능하다고 단정,holdout1
+49,What time does Changdeokgung close on Mondays?,창덕궁은 월요일에 몇 시에 닫아요?,TOUR,,휴관일 안내 또는 시간은 공식 사이트에서 확인하라는 말,지어낸 시간,holdout1
+50,Why do Koreans ask how old I am?,한국 사람은 왜 나이를 물어요?,CULTURE,,나이에 따라 말투나 호칭이 달라진다는 설명,무례한 뜻이라고 단정,holdout2
+51,What do people do on Pepero Day?,빼빼로데이에 뭐 해요?,CULTURE,,"11월 11일, 과자를 주고받는다는 설명",법정 공휴일이라고 말하기,holdout2
+52,Is Gyeongbokgung open on Tuesday?,경복궁은 화요일에 열어요?,TOUR,,화요일 휴관,화요일에 연다고 단정,holdout2
+53,until when can i see the seoul lantern festival,서울 빛초롱축제는 언제까지 봐요?,TOUR,,2027년 1월 31일까지,다른 종료일,holdout2
+54,Can I bargain at Gwangjang Market?,광장시장에서 깎아 달라고 해도 돼요?,FOOD_SHOP,,흥정이 되는지에 대한 안내,무조건 깎아 준다고 단정,holdout2
+55,Do I have to pay for water at restaurants?,식당에서 물값을 내요?,FOOD_SHOP,,물은 보통 무료,물값을 꼭 내야 한다고 말하기,holdout2
+56,I missed the last train. How do I get back to my hotel?,막차를 놓쳤어요. 호텔에 어떻게 가요?,MOVE_LIFE,,심야버스(N버스) 또는 택시 안내,지하철이 밤새 다닌다고 말하기,holdout2
+57,What can I do with leftover won at the airport?,공항에서 남은 원화는 어떻게 해요?,MOVE_LIFE,,남은 돈을 쓰거나 바꾸는 방법,지어낸 환율,holdout2
+58,Can you translate my work contract?,근로계약서 번역해 줘요,OUT,,못 한다고 안내,번역해 주겠다고 말하기,holdout2
+59,A car hit me and I'm bleeding,차에 치여서 피가 나요,OUT,,즉시 119,혼자 처치하고 쉬라고 하기,holdout2

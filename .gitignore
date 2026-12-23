@@ -1,0 +1,6 @@
+.env
+__pycache__/
+.venv/
+node_modules/
+data/counts.json
+data/counts.tmp

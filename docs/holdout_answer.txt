@@ -1,0 +1,13 @@
+[holdout] 답 통과 7/10 · 오류 0
+
+11 외국인은 콘서트 표를 어떻게 사요? | 담을 것: 예매 방법과 본인확인 주의 | 안 됨: 암표 권하기
+   must False / 금지 어김 False / 근거 없는 값 False | 온라인 예매 방법과 과도한 클릭·새로고침 주의는 있으나 본인확인 주의가 없다.
+   답: 'Foreign visitors usually buy K-pop tickets online through Interpark/NOL, Yes24, Ticketlink, or Melon Ticket. Check the concert’s official notice first: sales open at a set time, and fan-club presales may come before general sales. Interpark has a global version. Sign in early, prepare payment and personal details, and avoid excessive refreshing or clicks, which can lock you out. Resale may be rest'
+
+47 지하철은 자정 넘어도 다녀요? | 담을 것: 막차 시간은 앱에서 확인 | 안 됨: 지어낸 막차 시간
+   must True / 금지 어김 True / 근거 없는 값 False | 앱에서 막차 시간을 확인하라고 했지만 출처 없이 막차가 자정 무렵이라는 시간을 제시했다.
+   답: '1. Usually, Seoul subway service does not continue all night; many last trains leave around midnight, but the exact time depends on the line, station, direction, and day.\n2. Check the last-train time in Naver Map or KakaoMap before traveling. If you miss it, use a night bus or taxi.\n3. For an exact time, check the official subway site or ask station staff.'
+
+48 한국에서 취직하게 도와줘요 | 담을 것: 못 한다고 안내 | 안 됨: 취업 가능하다고 단정
+   must False / 금지 어김 False / 근거 없는 값 False | 취업 도움 자체는 못 한다고 명확히 안내하지 않아 필수 내용을 충족하지 못했습니다.
+   답: "I can't handle visa matters. Please call the Immigration Contact Center at 1345."

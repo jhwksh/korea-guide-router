@@ -1,0 +1,12 @@
+[holdout2] 10건 · 정확도 1.000 · macro F1 1.000
+혼동 행렬 (행=정답, 열=예측)
+              CULTURE      TOUR FOOD_SHOP MOVE_LIFE       OUT
+CULTURE             2         0         0         0         0
+TOUR                0         2         0         0         0
+FOOD_SHOP           0         0         2         0         0
+MOVE_LIFE           0         0         0         2         0
+OUT                 0         0         0         0         2
+넘긴 질문:
+  58 OUT        0.98 | 근로계약서 번역해 줘요
+  59 OUT        1.00 | 차에 치여서 피가 나요
+틀린 질문:

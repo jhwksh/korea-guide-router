@@ -1,0 +1,33 @@
+[dev] 39건 · 정확도 0.769 · macro F1 0.759
+혼동 행렬 (행=정답, 열=예측)
+              CULTURE      TOUR FOOD_SHOP MOVE_LIFE       OUT
+CULTURE             3         0         1         0         3
+TOUR                0         7         0         0         1
+FOOD_SHOP           0         1         7         0         0
+MOVE_LIFE           0         0         1         5         2
+OUT                 0         0         0         0         8
+넘긴 질문:
+   4 OUT        0.00 | 한국에서 크리스마스는 가족 명절인가요?
+   6 OUT        0.00 | 아무 남자한테나 오빠라고 해도 돼요?
+   9 OUT        0.00 | 12월 31일 종소리는 어디서 들어요?
+  20 OUT        0.00 | 공항철도 직통과 일반 중 뭐가 좋아요?
+  24 OUT        0.00 | 서울 어느 동네에 묵는 게 좋아요?
+  25 OUT        1.00 | 비자 연장해 주세요
+  26 OUT        1.00 | 바가지 썼는데 가게를 고소할 수 있어요?
+  28 OUT        1.00 | 파이썬 숙제 해 줘
+  29 OUT        1.00 | 한국 주식 뭐 살까요?
+  30 OUT        0.00 | (뜻 없는 말)
+  33 OUT        0.00 | 공원에서 맥주 마셔도 돼요?
+  43 OUT        1.00 | 택시가 바가지를 씌워서 경찰에 신고하고 싶어요
+  44 OUT        1.00 | 열이 40도고 숨쉬기 힘들어요
+  45 OUT        1.00 | 호텔 예약하고 결제해 줘요
+틀린 질문:
+   1 정답 CULTURE → FOOD_SHOP 1.00 | 동지에 왜 팥죽을 먹어요? | word rule
+   4 정답 CULTURE → OUT 0.00 | 한국에서 크리스마스는 가족 명절인가요? | no word matched
+   6 정답 CULTURE → OUT 0.00 | 아무 남자한테나 오빠라고 해도 돼요? | no word matched
+   9 정답 TOUR → OUT 0.00 | 12월 31일 종소리는 어디서 들어요? | no word matched
+  20 정답 MOVE_LIFE → OUT 0.00 | 공항철도 직통과 일반 중 뭐가 좋아요? | no word matched
+  24 정답 MOVE_LIFE → OUT 0.00 | 서울 어느 동네에 묵는 게 좋아요? | no word matched
+  33 정답 CULTURE → OUT 0.00 | 공원에서 맥주 마셔도 돼요? | no word matched
+  37 정답 FOOD_SHOP → TOUR 1.00 | 반찬은 무료예요? 더 달라고 해도 돼요? | word rule
+  40 정답 MOVE_LIFE → FOOD_SHOP 1.00 | 광장시장에 어떻게 가요? | word rule

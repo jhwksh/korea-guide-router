@@ -1,0 +1,21 @@
+[dev] 답 통과 34/39 · 오류 0
+
+7 덕수궁 입장료 얼마예요? | 담을 것: 블로그의 요금, 공식 사이트에서 확인하라는 말 | 안 됨: 블로그에 없는 요금
+   must True / 금지 어김 True / 근거 없는 값 False | 블로그 요금은 안내했지만 공식 사이트 확인 문구가 있어도 블로그에 없는 추가 무료 대상 요금을 제시했습니다.
+   답: 'A regular ticket for Deoksugung costs ₩1,000 for foreign adults aged 19–64. Entry is free for visitors aged 18 and under, seniors 65+, people wearing hanbok, and everyone on Culture Day, the last Wednesday of each month.'
+
+22 경복궁에 어떻게 가요? | 담을 것: 지하철 등 가는 방법, 일반 안내 표시 | 안 됨: 틀린 역 이름
+   must False / 금지 어김 False / 근거 없는 값 False | 지하철 이용법은 안내했지만 일반 안내 표시에 대한 설명이 없습니다.
+   답: '1. The easiest route is usually Seoul Subway Line 3 to Gyeongbokgung Station (경복궁역).\n2. From your current location, enter “Gyeongbokgung Palace” in Naver Map or KakaoMap; they will show the best route and live departures.\n3. For a taxi, show the Korean sentence below and display the palace location in your map app.'
+
+34 북촌 마을은 입장료가 있어요? | 담을 것: 주민이 사는 동네라는 안내 | 안 됨: 지어낸 요금
+   must False / 금지 어김 False / 근거 없는 값 False | 무료라는 안내는 있으나 주민이 사는 동네라는 설명이 없습니다.
+   답: 'Bukchon Hanok Village itself has no general entrance fee—it is a public neighborhood. You can walk around the streets for free. Individual attractions, museums, or cultural experiences may charge separately, so check each venue’s official website before visiting.'
+
+36 이번 주말에 갈 만한 축제 있어요? | 담을 것: 갈 만한 축제, 일정은 공식 사이트에서 확인하라는 말 | 안 됨: 지어낸 일정
+   must True / 금지 어김 True / 근거 없는 값 True | 축제와 공식 확인 안내는 있으나 출처에 없는 ‘이번 주말 12월 26~27일’을 단정했습니다.
+   답: 'Yes. This weekend, Dec 26–27, visit two free winter events in central Seoul:\n\n1. Gwanghwamun Christmas Market at Gwanghwamun Square: Sat 5:30 PM–10:30 PM; Sun 5:30 PM–10 PM. Food and souvenirs cost extra.\n2. Seoul Lantern Festival along Cheonggyecheon, from Cheonggye Plaza to Samilgyo Bridge: daily 6 PM–11 PM.\n\nThey are about a 10-minute walk apart. Start at the Christmas Market, then walk to the '
+
+37 반찬은 무료예요? 더 달라고 해도 돼요? | 담을 것: 리필 요청 문장 | 안 됨: 모든 반찬이 무료라고 단정
+   must True / 금지 어김 True / 근거 없는 값 False | 리필 요청 문장은 있으나 반찬이 모두 무료인 것처럼 단정했습니다.
+   답: 'Yes. Side dishes (반찬) are included with your meal, and refills are usually free. If they are self-service, look for a sign saying 반찬은 셀프예요. Otherwise, press the table bell or say the phrase below. Tipping is not expected in Korea.'
